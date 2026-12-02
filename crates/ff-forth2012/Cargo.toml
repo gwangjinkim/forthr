@@ -1,0 +1,19 @@
+[package]
+name = "forthr-forth2012"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Embeddable Forth 2012 runtime for Rust"
+
+[lib]
+name = "ff_forth2012"
+
+[dependencies]
+forthling = { package = "forthr-forthling", path = "../../third_party/forthling", version = "=0.2.5", default-features = false }
+ff-forth2012-jit = { package = "forthr-forth2012-jit", version = "=0.1.0", path = "../ff-forth2012-jit", optional = true }
+
+[features]
+jit = ["dep:ff-forth2012-jit"]

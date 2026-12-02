@@ -1,0 +1,20 @@
+[package]
+name = "forthr-forthling"
+version = "0.2.5"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+repository = "https://github.com/gwangjinkim/forthr"
+description = "Forthr’s MIT-licensed fork of the Forthling VM"
+readme = "README.md"
+autobins = false
+
+[lib]
+name = "forthling"
+
+[features]
+default = ["help"]
+help = []
+
+[lints.rust]
+unsafe_code = "forbid"

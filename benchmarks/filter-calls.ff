@@ -1,0 +1,11 @@
+: weight ( i64 i64 i64 -- i64 i64 i64 )
+  over over < if rot 3 + rot rot else rot 1 + rot rot then
+;
+: filter ( i64 i64 -- i64 )
+  0 swap rot
+  begin dup 0 > while
+    weight 1 -
+  repeat
+  drop drop
+;
+filter

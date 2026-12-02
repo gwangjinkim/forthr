@@ -1,0 +1,4 @@
+phase,samples,iterations,median_ns,mad_ns,min_ns,max_ns
+cranelift_compile_finalize,9,16,396130.2,4109.5,391510.4,566091.1
+reference_warm,9,64,897482.4,2158.2,892080.1,1018925.8
+cranelift_warm,9,64,30911.5,201.8,30480.5,31981.8

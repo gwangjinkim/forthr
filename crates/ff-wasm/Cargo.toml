@@ -1,0 +1,18 @@
+[package]
+name = "forthr-wasm"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Wasmtime backend for the Forthr checked engine"
+
+[lib]
+name = "ff_wasm"
+
+[dependencies]
+ff-core = { package = "forthr-core", version = "=0.1.0", path = "../ff-core" }
+wasm-encoder = { version = "=0.254.2", default-features = false, features = ["std"] }
+wasmparser = { version = "=0.254.2", default-features = false, features = ["std", "validate", "features"] }
+wasmtime = { version = "=48.0.10", default-features = false, features = ["cranelift", "runtime", "std"] }

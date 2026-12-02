@@ -1,0 +1,2 @@
+# The vendored files keep the upstream release formatting.
+disable_all_formatting = true

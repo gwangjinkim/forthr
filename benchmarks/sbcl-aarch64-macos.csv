@@ -1,0 +1,10 @@
+workload,phase,sample,invocations,elapsed_ns,ns_per_invocation,checksum
+filter,sbcl_unmetered_warm,1,64,189000,2953.13,1047520
+filter,sbcl_unmetered_warm,2,64,189000,2953.13,1047520
+filter,sbcl_unmetered_warm,3,64,190000,2968.75,1047520
+filter,sbcl_unmetered_warm,4,64,190000,2968.75,1047520
+filter,sbcl_unmetered_warm,5,64,188000,2937.50,1047520
+filter,sbcl_unmetered_warm,6,64,186000,2906.25,1047520
+filter,sbcl_unmetered_warm,7,64,188000,2937.50,1047520
+filter,sbcl_unmetered_warm,8,64,201000,3140.63,1047520
+filter,sbcl_unmetered_warm,9,64,185000,2890.63,1047520

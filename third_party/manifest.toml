@@ -1,0 +1,179 @@
+schema_version = 1
+review_date = "2026-12-01"
+
+[[reference]]
+name = "rtForth"
+repository = "https://github.com/chengchangwu/rtforth"
+revision = "8f080b7b04a2649b076b5d57ea239b4604c69ca0"
+files = ["src/core.rs", "src/memory.rs", "src/mock_vm.rs", "examples/simple.rs", "examples/vm.rs"]
+license = "MIT OR Apache-2.0"
+mode = "design-reference"
+milestone = "M0–M5"
+
+[[reference]]
+name = "Factor"
+repository = "https://github.com/factor/factor"
+revision = "f05a4e9d49d17881c65f9b21e05095d0ff3adc50"
+files = ["basis/stack-checker/stack-checker.factor", "basis/stack-checker/branches/branches.factor", "basis/stack-checker/row-polymorphism/row-polymorphism.factor", "basis/stack-checker/errors/errors.factor", "basis/compiler/tree/builder/builder.factor"]
+license = "BSD-2-Clause"
+mode = "design-reference"
+milestone = "M0–M3"
+
+[[reference]]
+name = "Gforth"
+repository = "https://github.com/forthy42/gforth"
+revision = "1d5eb408246242e4a07da1fe1413b376682f479f"
+files = ["prim", "peeprules.vmg", "engine/engine.c", "test/core.fs", "test/gforth.fs"]
+license = "GPL-3.0-or-later"
+exceptions = "Reviewed core only. Tests contain file-specific terms."
+mode = "design-reference"
+milestone = "M0–M6"
+
+[[reference]]
+name = "ccforth"
+repository = "https://github.com/ncw/ccforth"
+revision = "92b242f43cac97a4c527dd817706c500c52ed7a6"
+files = ["pkg/compiler/stackeffect.go", "pkg/compiler/vstack.go", "pkg/compiler/emit_param.go", "pkg/compiler/peephole.go", "runtime/runtime.c.src", "integration_test.go"]
+license = "MIT"
+exceptions = "Generated output and vendored tests have distinct notices."
+mode = "design-reference"
+milestone = "M0–M7"
+
+[[reference]]
+name = "Forthling"
+repository = "https://github.com/DeSchaker/forthling"
+revision = "19afa9951a7ba45b9c770367a069721ae2184167"
+version = "0.2.5"
+files = ["Cargo.toml", "COMPLIANCE.md", "src/lib.rs", "src/sandbox.rs", "src/compiler.rs", "src/dictionary.rs", "src/typed.rs", "src/interpreter.rs", "src/run.rs", "src/report.rs", "mcp/src/lib.rs", "docs/embedding.md"]
+license = "MIT"
+mode = "design-reference"
+milestone = "M0–M5"
+
+[[reference]]
+name = "Forthling release for ff-forth2012"
+repository = "https://github.com/DeSchaker/forthling"
+revision = "4787f5b303f8ffaee0352b5b36102360a626c93a"
+version = "0.2.5"
+files = ["Cargo.toml", "LICENSE", "COMPLIANCE.md", "src/"]
+license = "MIT"
+mode = "vendored Cargo dependency with native projection hooks"
+destination = "third_party/forthling"
+milestone = "Forth 2012 profile"
+
+[[reference]]
+name = "Ferth"
+repository = "https://github.com/benwebber/ferth"
+revision = "6e396442a51ed142a44ec2488d4ae22def29173c"
+version = "0.2.0"
+files = ["Cargo.toml", "src/lib.rs", "src/vm.rs", "src/kernel.rs", "src/data.rs", "src/header.rs", "src/packed.rs", "src/kernel/context.rs", "src/kernel/dict.rs", "README.md"]
+license = "MIT"
+mode = "design-reference"
+milestone = "M0–M6"
+
+[[reference]]
+name = "Mnemos Forth3"
+repository = "https://github.com/tosc-rs/mnemos"
+revision = "7006a38b8b380e4121404b22da77e76af2da4125"
+version = "0.1.0"
+files = ["source/forth3/Cargo.toml", "source/forth3/README.md", "source/forth3/src/lib.rs"]
+license = "MIT OR Apache-2.0"
+mode = "design-reference"
+milestone = "M0"
+
+[[reference]]
+name = "ptdecker/rforth"
+repository = "https://github.com/ptdecker/rforth"
+revision = "6d16f98ff168eb146ea4e79bf9c5d9014f6aed88"
+version = "0.9.0"
+files = ["Cargo.toml", "README.md"]
+license = "Unlicense"
+mode = "design-reference"
+milestone = "M0"
+
+[[reference]]
+name = "twolodzko/forth-rs"
+repository = "https://github.com/twolodzko/forth-rs"
+revision = "36a8080d2a191ec6988441b2e49c58eb9281c24c"
+version = "0.1.0"
+files = ["Cargo.toml", "README.md"]
+license = "unresolved"
+mode = "design-reference"
+milestone = "M0"
+
+[[reference]]
+name = "rust-embed-forth"
+repository = "https://github.com/howerj/rust-embed-forth"
+revision = "27f2d434063852b5cc58c054f70d0eaf56a3e8ff"
+version = "0.2.1"
+files = ["Cargo.toml", "LICENSE"]
+license = "MIT"
+mode = "design-reference"
+milestone = "M0"
+
+[[reference]]
+name = "Cranelift"
+repository = "https://github.com/bytecodealliance/wasmtime"
+version = "0.135.10"
+checksum = "76632a2b39a08bff6051d774dba689bf3d3e0f559fab06118161ac99760423d7"
+files = ["cranelift/jit/src/backend.rs", "cranelift/jit/examples/jit-minimal.rs", "cranelift/frontend/src/frontend.rs", "cranelift/codegen/src/verifier/mod.rs"]
+license = "Apache-2.0 WITH LLVM-exception"
+mode = "dependency"
+milestone = "M7"
+checksum_scope = "cranelift-jit crate; the other exact packages are recorded in Cargo.lock"
+
+[[reference]]
+name = "Wasmtime"
+repository = "https://github.com/bytecodealliance/wasmtime"
+version = "48.0.10"
+checksum = "8f47e5ae0d077a8415d626b028a1701fd4d4b3ed4d57e21a0b5daefe99ae81f1"
+files = ["docs/security.md", "crates/wasmtime/src/runtime/module.rs", "crates/wasmtime/src/runtime/limits.rs"]
+license = "Apache-2.0 WITH LLVM-exception"
+mode = "dependency"
+milestone = "M8"
+
+[[reference]]
+name = "wasm-encoder"
+repository = "https://github.com/bytecodealliance/wasm-tools"
+version = "0.254.2"
+checksum = "ebaca0b540bdb15d195ff34fb23074255948708b8916a11a339ba4513dc61906"
+files = ["crates/wasm-encoder/src/core/code.rs"]
+license = "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT"
+mode = "dependency"
+milestone = "M8"
+
+[[reference]]
+name = "wasmparser"
+repository = "https://github.com/bytecodealliance/wasm-tools"
+version = "0.254.2"
+checksum = "c5ff8685b587722894b6f25958fc608d315b93b8d23647bfb567664e7006d757"
+files = ["crates/wasmparser/src/validator.rs"]
+license = "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT"
+mode = "dependency"
+milestone = "M8"
+
+[[reference]]
+name = "Serde"
+repository = "https://github.com/serde-rs/serde"
+version = "1.0.229"
+checksum = "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba"
+license = "MIT OR Apache-2.0"
+mode = "dependency"
+milestone = "M1–M9"
+
+[[reference]]
+name = "serde_json"
+repository = "https://github.com/serde-rs/json"
+version = "1.0.154"
+checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+license = "MIT OR Apache-2.0"
+mode = "dependency"
+milestone = "M1–M9"
+
+[[reference]]
+name = "RustCrypto SHA-2"
+repository = "https://github.com/RustCrypto/hashes"
+version = "0.10.9"
+checksum = "a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283"
+license = "MIT OR Apache-2.0"
+mode = "dependency"
+milestone = "M9"

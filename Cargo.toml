@@ -1,0 +1,18 @@
+[workspace]
+resolver = "3"
+members = ["crates/ff-core", "crates/ff-cli", "crates/ff-wasm", "crates/ff-cranelift", "crates/ff-forth2012", "crates/ff-forth2012-jit"]
+exclude = ["third_party/forthling"]
+default-members = ["crates/ff-core", "crates/ff-cli"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/gwangjinkim/forthr"
+readme = "README.md"
+
+[profile.release]
+# Cargo ignores Forthling's own release profile when it is a dependency.
+lto = "fat"
+codegen-units = 1

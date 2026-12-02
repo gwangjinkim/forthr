@@ -1,0 +1,25 @@
+[package]
+name = "forthr-cranelift"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Cranelift backend for the Forthr checked engine"
+include = ["src/**"]
+
+[lib]
+name = "ff_cranelift"
+
+[dependencies]
+ff-core = { package = "forthr-core", version = "=0.1.0", path = "../ff-core" }
+cranelift-codegen = "=0.135.10"
+cranelift-frontend = "=0.135.10"
+cranelift-jit = "=0.135.10"
+cranelift-module = "=0.135.10"
+cranelift-native = "=0.135.10"
+
+[[bench]]
+name = "native"
+harness = false

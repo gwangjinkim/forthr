@@ -1,0 +1,17 @@
+(load (format nil "~A/forth.lisp" (sb-ext:posix-getenv "LISP_FORTH")))
+
+(let ((forth (lisp-forth:make-forth))
+      (source (merge-pathnames "filter.fs" *load-truename*))
+      (batches (parse-integer (or (sb-ext:posix-getenv "FORTH_FILTER_BATCHES") "1"))))
+  (with-open-file (input source)
+    (lisp-forth:run-repl :forth forth :input input))
+  (flet ((run () (loop repeat batches sum (lisp-forth:call-word forth "filter-batch" 64))))
+    (assert (= 1047520 (lisp-forth:call-word forth "filter-batch" 64)))
+    (run)
+    (dotimes (trial 9)
+      (let* ((start (get-internal-real-time))
+             (checksum (run))
+             (elapsed (- (get-internal-real-time) start)))
+        (format t "filter ~D ~D~%"
+                (round (* elapsed 1000000) internal-time-units-per-second)
+                checksum)))))

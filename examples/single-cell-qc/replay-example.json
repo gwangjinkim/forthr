@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "metric_table_sha256": "f79e5ac2e315b91dc86e8bf0d7a23170a8796eaffcf08beb48669a5e9ec672f6",
+  "cell": {
+    "barcode": "AAAGATCTGGGCAA-1",
+    "detected_genes": 552,
+    "total_umis": 1348,
+    "mitochondrial_umis": 80
+  },
+  "cell_sha256": "32cba1639ca1e0fd2e61eedd0850ad2be0f1ffe12603a76e3df67b6ffcc51e09",
+  "fuel_limit": 64,
+  "dictionary_sha256": "a8e75f4d6c10b0b06aa7f4f9d2d24eb3ce1088cebf48d736e17ec4f1c6765bb3",
+  "dictionary_snapshot": "{\"format\":\"ff-dictionary\",\"schema_version\":1,\"semantic_version\":1,\"fuel_model_version\":1,\"content_hash\":\"c47899d5422011d8d381766dff2c11c1303340f140706c79855a9b862cc9ff9a\",\"payload\":{\"words\":[{\"id\":0,\"name\":\"gene-band?\",\"signature\":{\"inputs\":[\"i64\"],\"outputs\":[\"bool\"]},\"dependencies\":[],\"source\":\": gene-band? ( i64 -- bool )\\n  dup 200 > swap 2500 < and\\n;\"},{\"id\":1,\"name\":\"mitochondrial-below?\",\"signature\":{\"inputs\":[\"i64\",\"i64\",\"i64\"],\"outputs\":[\"bool\"]},\"dependencies\":[],\"source\":\": mitochondrial-below? ( i64 i64 i64 -- bool )\\n  rot * swap 100 * >\\n;\"},{\"id\":2,\"name\":\"qc-with-limit\",\"signature\":{\"inputs\":[\"i64\",\"i64\",\"i64\",\"i64\"],\"outputs\":[\"bool\",\"bool\",\"bool\"]},\"dependencies\":[0,1],\"source\":\": qc-with-limit ( i64 i64 i64 i64 -- bool bool bool )\\n  mitochondrial-below?\\n  swap gene-band? swap over over and\\n;\"},{\"id\":3,\"name\":\"mt-limit\",\"signature\":{\"inputs\":[],\"outputs\":[\"i64\"]},\"dependencies\":[],\"source\":\": mt-limit ( -- i64 ) 5 ;\"},{\"id\":4,\"name\":\"baseline-qc\",\"signature\":{\"inputs\":[\"i64\",\"i64\",\"i64\"],\"outputs\":[\"bool\",\"bool\",\"bool\"]},\"dependencies\":[2,3],\"source\":\": baseline-qc ( i64 i64 i64 -- bool bool bool )\\n  mt-limit qc-with-limit\\n;\"},{\"id\":5,\"name\":\"mt-limit\",\"signature\":{\"inputs\":[],\"outputs\":[\"i64\"]},\"dependencies\":[],\"source\":\": mt-limit ( -- i64 ) 10 ;\"},{\"id\":6,\"name\":\"candidate-qc\",\"signature\":{\"inputs\":[\"i64\",\"i64\",\"i64\"],\"outputs\":[\"bool\",\"bool\",\"bool\"]},\"dependencies\":[2,5],\"source\":\": candidate-qc ( i64 i64 i64 -- bool bool bool )\\n  mt-limit qc-with-limit\\n;\"}],\"latest\":{\"baseline-qc\":4,\"candidate-qc\":6,\"gene-band?\":0,\"mitochondrial-below?\":1,\"mt-limit\":5,\"qc-with-limit\":2}}}",
+  "baseline": {
+    "outcome": {
+      "genes_pass": true,
+      "mitochondrial_pass": false,
+      "keep": false,
+      "fuel_used": 30
+    },
+    "mitochondrial_word_version": 3,
+    "mitochondrial_word_source": ": mt-limit ( -- i64 ) 5 ;",
+    "trace_events": 30,
+    "trace_sha256": "51fe83e754765840c5946889238411205972a074325dac348d7d6bb52d2babb3"
+  },
+  "candidate": {
+    "outcome": {
+      "genes_pass": true,
+      "mitochondrial_pass": true,
+      "keep": true,
+      "fuel_used": 30
+    },
+    "mitochondrial_word_version": 5,
+    "mitochondrial_word_source": ": mt-limit ( -- i64 ) 10 ;",
+    "trace_events": 30,
+    "trace_sha256": "6a5f559c8ec4f51ea917cc7a69498d7d6d858945ad66dc019383a7777c190c25"
+  }
+}

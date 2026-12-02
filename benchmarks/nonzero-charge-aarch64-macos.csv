@@ -1,0 +1,17 @@
+workload,variant,sequence,median_ns,mad_ns,min_ns,max_ns
+scalar,baseline,1,125.4,4.8,98.7,131.6
+scalar,nonzero,2,131.9,4.6,127.1,179.6
+scalar,nonzero,3,124.3,5.4,117.4,131.3
+scalar,baseline,4,110.0,2.1,105.3,114.8
+filter,baseline,1,802145.8,1831.4,796026.0,814286.5
+filter,nonzero,2,853674.5,1682.9,850770.2,872705.7
+filter,nonzero,3,884371.8,2821.6,878173.2,912819.7
+filter,baseline,4,800434.9,1663.4,797779.3,819322.3
+filter_calls,baseline,1,861880.9,3274.1,858322.3,879461.6
+filter_calls,nonzero,2,937128.9,14092.5,914863.3,958212.2
+filter_calls,nonzero,3,939276.7,14140.0,909344.4,964912.1
+filter_calls,baseline,4,894369.1,7131.5,884448.6,930462.2
+buffer,baseline,1,332959.6,6545.6,325979.2,346375.0
+buffer,nonzero,2,400662.8,13592.4,374152.3,417481.8
+buffer,nonzero,3,382768.2,10502.6,372265.6,427203.1
+buffer,baseline,4,350891.9,3178.4,344726.6,359316.4

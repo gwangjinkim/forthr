@@ -1,0 +1,4 @@
+threshold	true 80 >=	80 70 >=	true
+branch	true if 1 else false then	false if 1 else 2 then	2
+loop	begin 7 false while drop true repeat	begin 7 false while drop repeat	7
+recursion	: down ( i64 -- i64 ) dup 0 > if recurse then ; 3 down	: down ( i64 -- i64 ) dup 0 > if 1 - recurse then ; 3 down	0

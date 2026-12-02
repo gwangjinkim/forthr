@@ -1,0 +1,26 @@
+[package]
+name = "forthr"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Embeddable Forth for Rust with a checked engine and a Forth 2012 runtime"
+include = ["src/**", "examples/rust_callback.rs"]
+
+[[bin]]
+name = "forth"
+path = "src/main.rs"
+
+[dependencies]
+ff-core = { package = "forthr-core", version = "=0.1.0", path = "../ff-core" }
+ff-forth2012 = { package = "forthr-forth2012", version = "=0.1.0", path = "../ff-forth2012" }
+serde = "1"
+serde_json = "1"
+ff-wasm = { package = "forthr-wasm", version = "=0.1.0", path = "../ff-wasm", optional = true }
+ff-cranelift = { package = "forthr-cranelift", version = "=0.1.0", path = "../ff-cranelift", optional = true }
+
+[features]
+wasm = ["dep:ff-wasm"]
+jit = ["dep:ff-cranelift", "ff-forth2012/jit"]

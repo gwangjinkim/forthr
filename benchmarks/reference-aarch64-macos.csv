@@ -1,0 +1,14 @@
+workload,phase,samples,iterations,median_ns,mad_ns,min_ns,max_ns
+scalar,reference_warm,9,20000,137.3,11.5,123.3,192.2
+scalar,fresh_compile_publish,9,128,495.2,53.1,438.2,560.5
+scalar,first_run,9,128,161.4,8.7,152.7,193.3
+filter,reference_warm,9,64,801175.1,3212.9,794930.3,905712.2
+filter,fresh_compile_publish,9,128,2316.0,12.0,2281.2,2612.0
+filter,first_run,9,128,799186.6,1357.1,797299.2,808566.4
+filter,rust_unmetered_warm,9,64,1926.4,84.0,1807.3,2075.5
+filter_calls,reference_warm,9,64,860969.4,1084.6,856627.0,877085.9
+filter_calls,fresh_compile_publish,9,128,2965.5,13.8,2923.4,3750.9
+filter_calls,first_run,9,128,863279.9,3139.7,856666.6,892961.9
+buffer,reference_warm,9,32,323040.4,951.8,321079.4,326925.8
+buffer,fresh_compile_publish,9,128,2358.4,15.2,2339.5,2406.3
+buffer,first_run,9,128,324035.2,1072.6,320301.8,332803.1
