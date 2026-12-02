@@ -7,7 +7,7 @@ license.workspace = true
 repository.workspace = true
 readme.workspace = true
 description = "Embeddable Forth for Rust with a checked engine and a Forth 2012 runtime"
-include = ["src/**", "examples/rust_callback.rs"]
+include = ["src/**", "examples/rust_callback.rs", "build.rs"]
 
 [[bin]]
 name = "forth"

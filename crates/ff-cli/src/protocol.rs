@@ -440,7 +440,7 @@ impl Protocol {
             source,
             source_hash: snapshot_hash(source.as_bytes()),
             dictionary_snapshot_hash,
-            dependency_lock_hash: snapshot_hash(include_bytes!("../../../Cargo.lock")),
+            dependency_lock_hash: snapshot_hash(include_bytes!(concat!(env!("OUT_DIR"), "/dependency-lock"))),
             build_commit: option_env!("FF_BUILD_COMMIT"),
             host_revision: self.session.host_revision(),
             portable_replay: replay.is_some(),
