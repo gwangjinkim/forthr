@@ -6,10 +6,10 @@ Your Rust application can load Forth source, pass values on the stack, and regis
 
 ## Try it
 
-Install the `forth` command from GitHub with Cranelift enabled.
+Install the `forth` command with Cranelift enabled. Forthr requires Rust 1.99 or newer. [Published crate](https://crates.io/crates/forthr)
 
 ```sh
-cargo install --git https://github.com/gwangjinkim/forthr.git forthr --locked --features jit
+cargo install forthr --locked --features jit
 forth eval '2 3 +'
 ```
 
@@ -47,7 +47,7 @@ cargo run --locked -p forthr --features wasm,jit --example policy_rollout
 
 ## Call Forth from Rust and Rust from Forth
 
-Add Forthr to a Rust project with `cargo add forthr --git https://github.com/gwangjinkim/forthr.git`.
+Add Forthr to a Rust project with `cargo add forthr`.
 
 This example registers a Rust function as a Forth word, then calls a Forth definition that uses it. Run it from the checkout with `cargo run --locked -p forthr --example rust_callback`.
 
